@@ -17,7 +17,16 @@ The **Banana Quiz Game** is an interactive, web-based mathematical puzzle applic
 4. **Virtual Identity:** Secure authentication, Bcrypt password hashing (`password_hash()`), timing-safe verification (`password_verify()`), session lifecycle management, and user-scoped data access.
 
 ---
+## Project Goals
 
+The main goals of the Banana Quiz Game are:
+
+- To develop an interactive mathematical puzzle game using PHP, JavaScript, and MySQL.
+- To integrate an external API for retrieving dynamic banana puzzle questions.
+- To implement secure user registration and login functionality.
+- To validate player answers on the server side and calculate scores.
+- To store and display individual player scores and game history.
+- To demonstrate distributed communication, interoperability, event-driven programming, and virtual identity.
 ## 2. Technology Stack
 
 - **Frontend:** HTML5, Modern CSS3 (CSS Grid & Flexbox, banana-inspired color palette), Vanilla JavaScript (ES6+, Fetch API).
