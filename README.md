@@ -230,6 +230,3 @@ During your viva or project presentation, reference these points:
 
 ---
 
-## 9. Academic Integrity & AI Assistance Statement
-
-In compliance with academic disclosure guidelines, artificial intelligence (Google Gemini / Antigravity AI pair programming assistant) was used as a software engineering tool to assist in code generation, architectural structure design, stylesheet optimization, and test documentation. All code has been reviewed, executed, verified, and commented with full explanatory notes.
