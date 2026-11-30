@@ -127,6 +127,22 @@ C:\xampp\php\php.exe -S localhost:8000
 3. Click **Choose File** and select `database.sql` from the project directory.
 4. Click **Import** (or **Go**) at the bottom.  
    *(Alternatively, run the SQL script directly in the SQL tab; it automatically creates the `banana_game` database and tables).*
+   ### Database Configuration
+
+The application uses PHP Data Objects (PDO) to establish a connection with the MySQL database.
+
+Default XAMPP database settings:
+
+- **Host:** `127.0.0.1`
+- **Port:** `3306`
+- **Database name:** `banana_game`
+- **Username:** `root`
+- **Password:** Empty by default
+- **Character encoding:** `utf8mb4`
+
+These settings are configured in `config/database.php`. If your local MySQL credentials are different, update the configuration before running the application.
+
+The application uses PDO prepared statements and exception-based error handling for database operations.
 
 ### Step 4: Access the Application
 Open your web browser and navigate to:
