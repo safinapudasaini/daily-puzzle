@@ -1,3 +1,6 @@
+## Project Status
+
+The Banana Quiz Game is currently developed as an undergraduate software engineering project. Core features include user authentication, interactive puzzles, score tracking, and game history.
 # 🍌 Banana Quiz Game – Distributed Web Application
 **Course:** CIS046-3 Software For Enterprise  
 **Academic Level:** Undergraduate University Assignment  
